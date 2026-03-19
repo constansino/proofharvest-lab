@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProofHarvest Lab</title>
+    <meta
+      name="description"
+      content="ProofHarvest Lab helps freelancers, agencies, and consultants ask for testimonials, referrals, and case study permission with cleaner post-delivery messages."
+    />
+    <meta name="theme-color" content="#fff4ef" />
+    <meta property="og:title" content="ProofHarvest Lab" />
+    <meta
+      property="og:description"
+      content="Generate testimonial asks, case study permission notes, and referral requests without sounding needy."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Outfit:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bloom bloom-a"></div>
+    <div class="bloom bloom-b"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">PH</span>
+        <span class="brand-copy">
+          <strong>ProofHarvest Lab</strong>
+          <small>Referral And Testimonial Tool</small>
+        </span>
+      </a>
+
+      <nav class="topnav">
+        <a href="#presets">Presets</a>
+        <a href="#builder">Builder</a>
+        <a href="#wallet">Crypto</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Small tool service 09</p>
+          <h1>Ask for proof while the win is still fresh instead of after it goes cold.</h1>
+          <p class="lead">
+            ProofHarvest Lab turns a finished project, strong result, or happy client moment
+            into cleaner testimonial asks, referral nudges, and case study permission notes
+            for freelancers, agencies, and consultants.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#builder">Open The Builder</a>
+            <button class="secondary-button" id="sampleButton" type="button">Load Sample Ask</button>
+          </div>
+
+          <ul class="metric-grid">
+            <li>
+              <strong>Testimonial</strong>
+              <span>ask for proof</span>
+            </li>
+            <li>
+              <strong>Referral</strong>
+              <span>ask for intros</span>
+            </li>
+            <li>
+              <strong>Case Study</strong>
+              <span>turn work into assets</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-label">What This Tool Does</p>
+          <h2>Most service sellers do good work and then miss the easiest growth move: turning delivery into proof, permission, and introductions.</h2>
+          <div class="panel-grid">
+            <article>
+              <h3>Time It</h3>
+              <p>Choose the right post-delivery moment instead of asking for social proof too late.</p>
+            </article>
+            <article>
+              <h3>Frame It</h3>
+              <p>Ask for the exact asset you need: quote, referral, intro, or case study permission.</p>
+            </article>
+            <article>
+              <h3>Reduce Friction</h3>
+              <p>Make the ask specific enough to answer quickly instead of creating another vague task for the client.</p>
+            </article>
+            <article>
+              <h3>Monetize It</h3>
+              <p>Use the free tool to sell testimonial packs, referral systems, and case study rewrite services.</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="preset-strip" id="presets">
+        <div class="section-head">
+          <p class="eyebrow">Proof Presets</p>
+          <h2>Start from the exact proof asset you want instead of sending another weak “if you are happy, let me know.”</h2>
+        </div>
+        <div class="preset-grid" id="presetGrid"></div>
+      </section>
+
+      <section class="builder" id="builder">
+        <div class="builder-shell">
+          <form class="controls" id="proofForm">
+            <div class="section-head compact">
+              <p class="eyebrow">Proof Builder</p>
+              <h2>Write the ask that feels easy to say yes to while the result is still visible.</h2>
+            </div>
+
+            <label class="field">
+              <span>Proof preset</span>
+              <select id="preset"></select>
+            </label>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Client type</span>
+                <select id="clientType">
+                  <option value="founder">Founder</option>
+                  <option value="marketing">Marketing team</option>
+                  <option value="agency">Agency partner</option>
+                  <option value="operator">Operator</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Completed work</span>
+                <select id="workType">
+                  <option value="audit">Audit or strategy work</option>
+                  <option value="build">Project build</option>
+                  <option value="sprint">One-off sprint</option>
+                  <option value="launch">Launch or campaign push</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Asset to collect</span>
+                <select id="assetType">
+                  <option value="quote">Short testimonial quote</option>
+                  <option value="case">Case study permission</option>
+                  <option value="referral">Referral or intro</option>
+                  <option value="video">Video or voice testimonial</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Tone</span>
+                <select id="tone">
+                  <option value="calm">Calm and grateful</option>
+                  <option value="warm">Warm and human</option>
+                  <option value="firm">Firm and clear</option>
+                  <option value="direct">Direct and efficient</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Ask strength</span>
+              <input id="askStrength" type="range" min="1" max="5" value="3" />
+              <small><strong id="askStrengthValue">Balanced</strong> pressure in the proof request.</small>
+            </label>
+
+            <fieldset class="field checklist">
+              <legend>What to emphasize</legend>
+              <label><input type="checkbox" value="result" /> the result achieved</label>
+              <label><input type="checkbox" value="ease" /> make the ask easy to answer</label>
+              <label><input type="checkbox" value="specific" /> ask for one specific format</label>
+              <label><input type="checkbox" value="permission" /> permission to reuse publicly</label>
+              <label><input type="checkbox" value="intro" /> intro to similar contacts</label>
+            </fieldset>
+
+            <label class="field">
+              <span>Context note</span>
+              <textarea
+                id="context"
+                rows="4"
+                placeholder="Optional: add the result, the quote angle you want, or the kind of person you want the referral to point toward."
+              ></textarea>
+            </label>
+          </form>
+
+          <section class="output">
+            <div class="section-head compact">
+              <p class="eyebrow">Output</p>
+              <h2>One email ask, one short nudge, one case study frame, one clean CTA.</h2>
+            </div>
+
+            <div class="message-grid">
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Email Ask</p>
+                    <h3 id="emailTitle">Proof request</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="emailText" type="button">Copy</button>
+                </div>
+                <pre id="emailText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Short Nudge</p>
+                    <h3 id="dmTitle">Chat version</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="dmText" type="button">Copy</button>
+                </div>
+                <pre id="dmText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Case Study Frame</p>
+                    <h3 id="caseTitle">Permission language</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="caseText" type="button">Copy</button>
+                </div>
+                <pre id="caseText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Referral Ask</p>
+                    <h3>What to say live</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="referralText" type="button">Copy</button>
+                </div>
+                <pre id="referralText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Close CTA</p>
+                    <h3>Clean next step</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="ctaText" type="button">Copy</button>
+                </div>
+                <pre id="ctaText"></pre>
+              </article>
+
+              <article class="message-card accent">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Crypto Checkout</p>
+                    <h3>Premium proof system support</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="paymentText" type="button">Copy</button>
+                </div>
+                <pre id="paymentText"></pre>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="ideas">
+        <div class="section-head">
+          <p class="eyebrow">How To Sell Around It</p>
+          <h2>Use the free tool as the front door, then sell the system behind repeat proof assets and referral flow.</h2>
+        </div>
+        <div class="idea-grid">
+          <article>
+            <h3>Testimonial Pack</h3>
+            <p>Build quote prompts, testimonial banks, and permission templates for your niche.</p>
+          </article>
+          <article>
+            <h3>Case Study Rewrite</h3>
+            <p>Turn raw client outcomes into cleaner public-facing proof that actually helps sell.</p>
+          </article>
+          <article>
+            <h3>Referral Flow Audit</h3>
+            <p>Review where happy clients stall and rewrite the ask into easier introductions and stronger proof.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wallet-strip" id="wallet">
+        <div>
+          <p class="eyebrow">Wallet</p>
+          <h2>Accept global crypto settlement for testimonial systems, case study rewrites, or referral-flow packs.</h2>
+        </div>
+        <div class="wallet-box">
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+          <button id="copyWalletButton" type="button">Copy Wallet</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>ProofHarvest Lab is a lightweight proof-and-referral surface for global service sellers.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
